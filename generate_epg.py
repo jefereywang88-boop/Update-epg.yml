@@ -8,22 +8,24 @@ from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 import requests
 
-# Add more On TV Tonight channel dictionaries to this list anytime
+# Configure channels here (each channel can use its own local timezone)
 CHANNELS = [
     {
         "id": "wowtv-canada.ca",
-        "name": "WOWTV (Canada)",
-        "url": "https://www.ontvtonight.com/ca/guide/listings/channel/615548249/wowtv-canada.html",
+        "name": "WOWTV HDTV (Canada)",
+        "url": "https://www.ontvtonight.com/ca/guide/listings/channel/305618362/wowtv-hdtv-canada.html",
+        "tz": "America/Vancouver",
     },
-    # Example for adding another channel:
+    # Add more channels anytime using the same format:
     # {
-    #     "id": "fairchild-tv.ca",
-    #     "name": "Fairchild TV",
+    #     "id": "example-channel.ca",
+    #     "name": "Example Channel",
     #     "url": "https://www.ontvtonight.com/ca/guide/listings/channel/CHANNEL_ID/slug.html",
+    #     "tz": "America/Vancouver",
     # },
 ]
 
-SOURCE_TZ = ZoneInfo("America/Toronto")
+DEFAULT_TZ = "America/Vancouver"
 REQUEST_DELAY_SEC = 1.0  # Polite delay between page requests
 HEADERS = {
     "User-Agent": (
@@ -34,7 +36,7 @@ HEADERS = {
 }
 
 
-def parse_start_time(base_date: date, time_text: str) -> datetime:
+def parse_start_time(base_date: date, time_text: str, tz: ZoneInfo) -> datetime:
     cleaned = re.sub(r"\s+", " ", time_text.strip().lower())
     parsed = datetime.strptime(cleaned, "%I:%M %p")
     return datetime(
@@ -43,7 +45,7 @@ def parse_start_time(base_date: date, time_text: str) -> datetime:
         base_date.day,
         parsed.hour,
         parsed.minute,
-        tzinfo=SOURCE_TZ,
+        tzinfo=tz,
     )
 
 
@@ -57,10 +59,10 @@ def fetch_soup(session: requests.Session, url: str) -> BeautifulSoup:
     return BeautifulSoup(resp.text, "html.parser")
 
 
-def discover_day_urls(soup: BeautifulSoup, base_url: str) -> dict[date, str]:
+def discover_day_urls(soup: BeautifulSoup, base_url: str, tz: ZoneInfo) -> dict[date, str]:
     """Find all available daily schedule URLs (?dt=YYYY-MM-DD) from the channel page."""
-    today_source = datetime.now(SOURCE_TZ).date()
-    day_urls: dict[date, str] = {today_source: base_url}
+    today_local = datetime.now(tz).date()
+    day_urls: dict[date, str] = {today_local: base_url}
 
     for a_tag in soup.find_all("a", href=True):
         full_url = urljoin(base_url, a_tag["href"])
@@ -74,7 +76,7 @@ def discover_day_urls(soup: BeautifulSoup, base_url: str) -> dict[date, str]:
             except ValueError:
                 pass
 
-        # Fallback: check link text formatted like "Monday 07 December 2026"
+        # Fallback: parse visible tab text like "Monday 07 December 2026"
         label = re.sub(r"\s+", " ", a_tag.get_text(" ", strip=True))
         try:
             parsed_label_date = datetime.strptime(label, "%A %d %B %Y").date()
@@ -82,16 +84,18 @@ def discover_day_urls(soup: BeautifulSoup, base_url: str) -> dict[date, str]:
         except ValueError:
             continue
 
-    # If no extra tabs were discovered in HTML, probe today + next 6 days
+    # If extra tabs are rendered via JS or not in <a> tags, probe today + next 6 days
     if len(day_urls) == 1:
         for offset in range(1, 7):
-            d = today_source + timedelta(days=offset)
+            d = today_local + timedelta(days=offset)
             day_urls[d] = f"{base_url}?dt={d.isoformat()}"
 
     return dict(sorted(day_urls.items()))
 
 
-def parse_schedule_table(soup: BeautifulSoup, schedule_date: date) -> list[tuple[datetime, str]]:
+def parse_schedule_table(
+    soup: BeautifulSoup, schedule_date: date, tz: ZoneInfo
+) -> list[tuple[datetime, str]]:
     slots: list[tuple[datetime, str]] = []
     for row in soup.select("table tr"):
         cells = [c.get_text(" ", strip=True) for c in row.find_all(["td", "th"])]
@@ -102,21 +106,25 @@ def parse_schedule_table(soup: BeautifulSoup, schedule_date: date) -> list[tuple
             continue
         if not title:
             continue
-        slots.append((parse_start_time(schedule_date, time_str), title))
+        slots.append((parse_start_time(schedule_date, time_str, tz), title))
     return slots
 
 
-def fetch_channel_slots(session: requests.Session, channel_cfg: dict) -> list[tuple[datetime, str]]:
+def fetch_channel_slots(
+    session: requests.Session, channel_cfg: dict
+) -> list[tuple[datetime, str]]:
     base_url = channel_cfg["url"]
-    first_soup = fetch_soup(session, base_url)
-    day_urls = discover_day_urls(first_soup, base_url)
+    tz = ZoneInfo(channel_cfg.get("tz", DEFAULT_TZ))
 
-    today_source = datetime.now(SOURCE_TZ).date()
+    first_soup = fetch_soup(session, base_url)
+    day_urls = discover_day_urls(first_soup, base_url, tz)
+
+    today_local = datetime.now(tz).date()
     all_slots: list[tuple[datetime, str]] = []
 
     for idx, (target_date, url) in enumerate(day_urls.items()):
-        # Skip past dates older than yesterday
-        if target_date < today_source - timedelta(days=1):
+        # Skip stale dates older than yesterday
+        if target_date < today_local - timedelta(days=1):
             continue
 
         if idx == 0 and url == base_url:
@@ -129,7 +137,7 @@ def fetch_channel_slots(session: requests.Session, channel_cfg: dict) -> list[tu
                 print(f"Warning: failed fetching {url}: {exc}")
                 continue
 
-        day_slots = parse_schedule_table(soup, target_date)
+        day_slots = parse_schedule_table(soup, target_date, tz)
         all_slots.extend(day_slots)
 
     # Deduplicate by start timestamp and sort chronologically across all days
@@ -137,7 +145,9 @@ def fetch_channel_slots(session: requests.Session, channel_cfg: dict) -> list[tu
     return sorted(deduped.items(), key=lambda item: item[0])
 
 
-def build_xmltv(channels_data: list[tuple[dict, list[tuple[datetime, str]]]]) -> ET.ElementTree:
+def build_xmltv(
+    channels_data: list[tuple[dict, list[tuple[datetime, str]]]]
+) -> ET.ElementTree:
     tv = ET.Element(
         "tv",
         {
@@ -146,13 +156,13 @@ def build_xmltv(channels_data: list[tuple[dict, list[tuple[datetime, str]]]]) ->
         },
     )
 
-    # Write all <channel> definitions first (standard XMLTV order)
+    # Write all <channel> entries first per XMLTV spec
     for channel_cfg, _ in channels_data:
         channel_el = ET.SubElement(tv, "channel", {"id": channel_cfg["id"]})
         dn_el = ET.SubElement(channel_el, "display-name")
         dn_el.text = channel_cfg["name"]
 
-    # Write <programme> entries for each channel
+    # Write <programme> entries across all scraped days
     for channel_cfg, slots in channels_data:
         channel_id = channel_cfg["id"]
         for idx, (start_dt, title) in enumerate(slots):
