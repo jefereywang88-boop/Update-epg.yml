@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="WOWTV-GitHub-EPG" source-info-url="https://www.ontvtonight.com/ca/guide/listings/channel/615548249/wowtv-canada.html">
+  <channel id="wowtv-canada.ca">
+    <display-name>WOWTV (Canada)</display-name>
+  </channel>
+  <programme start="20261206000000 -0500" stop="20261206003000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Cantonese Drama</title>
+  </programme>
+  <programme start="20261206003000 -0500" stop="20261206010000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Cantonese Drama</title>
+  </programme>
+  <programme start="20261206010000 -0500" stop="20261206013000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">The House of 72 Tenants</title>
+  </programme>
+  <programme start="20261206013000 -0500" stop="20261206020000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">The House of 73 Tenants IV</title>
+  </programme>
+  <programme start="20261206020000 -0500" stop="20261206023000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">History Legend</title>
+  </programme>
+  <programme start="20261206023000 -0500" stop="20261206030000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Rediscovering China</title>
+  </programme>
+  <programme start="20261206030000 -0500" stop="20261206033000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Nature and Science</title>
+  </programme>
+  <programme start="20261206033000 -0500" stop="20261206040000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Storyboard</title>
+  </programme>
+  <programme start="20261206040000 -0500" stop="20261206043000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Vietnamese Drama</title>
+  </programme>
+  <programme start="20261206043000 -0500" stop="20261206050000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Vietnamese Drama</title>
+  </programme>
+  <programme start="20261206050000 -0500" stop="20261206053000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Vietnamese Drama</title>
+  </programme>
+  <programme start="20261206053000 -0500" stop="20261206060000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Vietnamese Drama</title>
+  </programme>
+  <programme start="20261206060000 -0500" stop="20261206063000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">WOWtv Cantonese News</title>
+  </programme>
+  <programme start="20261206063000 -0500" stop="20261206070000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">History Legend</title>
+  </programme>
+  <programme start="20261206070000 -0500" stop="20261206073000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">WOWtv Cantonese News</title>
+  </programme>
+  <programme start="20261206073000 -0500" stop="20261206080000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Poetry Calligraphy Painting</title>
+  </programme>
+  <programme start="20261206080000 -0500" stop="20261206083000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">WOWtv Cantonese News</title>
+  </programme>
+  <programme start="20261206083000 -0500" stop="20261206090000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Tasty China</title>
+  </programme>
+  <programme start="20261206090000 -0500" stop="20261206093000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Special Edition</title>
+  </programme>
+  <programme start="20261206093000 -0500" stop="20261206094500 -0500" channel="wowtv-canada.ca">
+    <title lang="en">History Legend</title>
+  </programme>
+  <programme start="20261206094500 -0500" stop="20261206100000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">History Legend</title>
+  </programme>
+  <programme start="20261206100000 -0500" stop="20261206103000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Travelogue</title>
+  </programme>
+  <programme start="20261206103000 -0500" stop="20261206110000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">History Legend</title>
+  </programme>
+  <programme start="20261206110000 -0500" stop="20261206113000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Cantonese Opera</title>
+  </programme>
+  <programme start="20261206113000 -0500" stop="20261206120000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Cantonese Opera</title>
+  </programme>
+  <programme start="20261206120000 -0500" stop="20261206123000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">City News</title>
+  </programme>
+  <programme start="20261206123000 -0500" stop="20261206130000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">China News</title>
+  </programme>
+  <programme start="20261206130000 -0500" stop="20261206133000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Urban Laugh Maker</title>
+  </programme>
+  <programme start="20261206133000 -0500" stop="20261206140000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Talk With Famous Doctors</title>
+  </programme>
+  <programme start="20261206140000 -0500" stop="20261206143000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Tasty China</title>
+  </programme>
+  <programme start="20261206143000 -0500" stop="20261206150000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">I Love Good Food</title>
+  </programme>
+  <programme start="20261206150000 -0500" stop="20261206153000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Portrait of Current Real Life</title>
+  </programme>
+  <programme start="20261206153000 -0500" stop="20261206160000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Poetry Calligraphy Painting</title>
+  </programme>
+  <programme start="20261206160000 -0500" stop="20261206163000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">The House of 72 Tenants</title>
+  </programme>
+  <programme start="20261206163000 -0500" stop="20261206170000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">The House of 72 Tenants</title>
+  </programme>
+  <programme start="20261206170000 -0500" stop="20261206173000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">History Legend</title>
+  </programme>
+  <programme start="20261206173000 -0500" stop="20261206180000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Special Edition</title>
+  </programme>
+  <programme start="20261206180000 -0500" stop="20261206183000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">WOWtv Mandarin News</title>
+  </programme>
+  <programme start="20261206183000 -0500" stop="20261206190000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">WOWtv Cantonese News</title>
+  </programme>
+  <programme start="20261206190000 -0500" stop="20261206193000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Variety Show</title>
+  </programme>
+  <programme start="20261206193000 -0500" stop="20261206200000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Variety Show</title>
+  </programme>
+  <programme start="20261206200000 -0500" stop="20261206203000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Variety Show</title>
+  </programme>
+  <programme start="20261206203000 -0500" stop="20261206210000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Variety Show</title>
+  </programme>
+  <programme start="20261206210000 -0500" stop="20261206213000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">Variety Show</title>
+  </programme>
+  <programme start="20261206213000 -0500" stop="20261206220000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">I Love Good Food</title>
+  </programme>
+  <programme start="20261206220000 -0500" stop="20261206223000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">A History Of China</title>
+  </programme>
+  <programme start="20261206223000 -0500" stop="20261206230000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">A History Of China</title>
+  </programme>
+  <programme start="20261206230000 -0500" stop="20261206233000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">WOWtv Mandarin News</title>
+  </programme>
+  <programme start="20261206233000 -0500" stop="20261207000000 -0500" channel="wowtv-canada.ca">
+    <title lang="en">WOWtv Cantonese News</title>
+  </programme>
+</tv>
