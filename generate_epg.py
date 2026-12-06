@@ -11,8 +11,8 @@ import requests
 # Configure channels here (each channel can use its own local timezone)
 CHANNELS = [
     {
-        "id": "CA| WOWTV",
-        "name": "CA| WOWTV",
+        "id": "wowtv-canada.ca",
+        "name": "WOWTV HDTV (Canada)",
         "url": "https://www.ontvtonight.com/ca/guide/listings/channel/305618362/wowtv-hdtv-canada.html",
         "tz": "America/Vancouver",
     },
@@ -50,7 +50,7 @@ def parse_start_time(base_date: date, time_text: str, tz: ZoneInfo) -> datetime:
 
 
 def format_xmltv_dt(dt: datetime) -> str:
-    return dt.strftime("%Y%m%d%H%M%S")
+    return dt.strftime("%Y%m%d%H%M%S %z")
 
 
 def fetch_soup(session: requests.Session, url: str) -> BeautifulSoup:
@@ -158,4 +158,54 @@ def build_xmltv(
 
     # Write all <channel> entries first per XMLTV spec
     for channel_cfg, _ in channels_data:
-        channel_el = ET.SubElement(tv, "channel", {"id": channel_cfg["id"]
+        channel_el = ET.SubElement(tv, "channel", {"id": channel_cfg["id"]})
+        dn_el = ET.SubElement(channel_el, "display-name")
+        dn_el.text = channel_cfg["name"]
+
+    # Write <programme> entries across all scraped days
+    for channel_cfg, slots in channels_data:
+        channel_id = channel_cfg["id"]
+        for idx, (start_dt, title) in enumerate(slots):
+            if idx + 1 < len(slots) and slots[idx + 1][0] > start_dt:
+                stop_dt = slots[idx + 1][0]
+            else:
+                stop_dt = start_dt + timedelta(minutes=30)
+
+            prog_el = ET.SubElement(
+                tv,
+                "programme",
+                {
+                    "start": format_xmltv_dt(start_dt),
+                    "stop": format_xmltv_dt(stop_dt),
+                    "channel": channel_id,
+                },
+            )
+            title_el = ET.SubElement(prog_el, "title", {"lang": "en"})
+            title_el.text = title
+
+    return ET.ElementTree(tv)
+
+
+def main():
+    channels_data = []
+    with requests.Session() as session:
+        for channel_cfg in CHANNELS:
+            slots = fetch_channel_slots(session, channel_cfg)
+            if not slots:
+                print(f"Warning: No schedule rows parsed for {channel_cfg['name']}")
+                continue
+            print(f"Parsed {len(slots)} programmes for {channel_cfg['name']}")
+            channels_data.append((channel_cfg, slots))
+
+    if not channels_data:
+        raise RuntimeError("No schedule rows parsed from any configured channel.")
+
+    tree = build_xmltv(channels_data)
+    ET.indent(tree, space="  ")
+    tree.write("epg.xml", encoding="utf-8", xml_declaration=True)
+    total_progs = sum(len(slots) for _, slots in channels_data)
+    print(f"Wrote {total_progs} total programmes across {len(channels_data)} channel(s) to epg.xml")
+
+
+if __name__ == "__main__":
+    main()
