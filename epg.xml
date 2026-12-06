@@ -1,1026 +1,1026 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="MultiChannel-GitHub-EPG" source-info-url="https://www.ontvtonight.com/ca/">
-  <channel id="wowtv-canada.ca">
-    <display-name>WOWTV HDTV (Canada)</display-name>
+  <channel id="CA| WOWTV">
+    <display-name>CA| WOWTV</display-name>
   </channel>
-  <programme start="20261206000000 -0700" stop="20261206003000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206000000" stop="20261206003000" channel="CA| WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
-  <programme start="20261206003000 -0700" stop="20261206010000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206003000" stop="20261206010000" channel="CA| WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
-  <programme start="20261206010000 -0700" stop="20261206013000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206010000" stop="20261206013000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261206013000 -0700" stop="20261206020000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206013000" stop="20261206020000" channel="CA| WOWTV">
     <title lang="en">The House of 73 Tenants IV</title>
   </programme>
-  <programme start="20261206020000 -0700" stop="20261206023000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206020000" stop="20261206023000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261206023000 -0700" stop="20261206030000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206023000" stop="20261206030000" channel="CA| WOWTV">
     <title lang="en">Rediscovering China</title>
   </programme>
-  <programme start="20261206030000 -0700" stop="20261206033000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206030000" stop="20261206033000" channel="CA| WOWTV">
     <title lang="en">Nature and Science</title>
   </programme>
-  <programme start="20261206033000 -0700" stop="20261206040000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206033000" stop="20261206040000" channel="CA| WOWTV">
     <title lang="en">Storyboard</title>
   </programme>
-  <programme start="20261206040000 -0700" stop="20261206043000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206040000" stop="20261206043000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261206043000 -0700" stop="20261206050000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206043000" stop="20261206050000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261206050000 -0700" stop="20261206053000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206050000" stop="20261206053000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261206053000 -0700" stop="20261206060000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206053000" stop="20261206060000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261206060000 -0700" stop="20261206063000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206060000" stop="20261206063000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261206063000 -0700" stop="20261206070000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206063000" stop="20261206070000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261206070000 -0700" stop="20261206073000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206070000" stop="20261206073000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261206073000 -0700" stop="20261206080000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206073000" stop="20261206080000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261206080000 -0700" stop="20261206083000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206080000" stop="20261206083000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261206083000 -0700" stop="20261206090000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206083000" stop="20261206090000" channel="CA| WOWTV">
     <title lang="en">Tasty China</title>
   </programme>
-  <programme start="20261206090000 -0700" stop="20261206093000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206090000" stop="20261206093000" channel="CA| WOWTV">
     <title lang="en">Special Edition</title>
   </programme>
-  <programme start="20261206093000 -0700" stop="20261206094500 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206093000" stop="20261206094500" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261206094500 -0700" stop="20261206100000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206094500" stop="20261206100000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261206100000 -0700" stop="20261206103000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206100000" stop="20261206103000" channel="CA| WOWTV">
     <title lang="en">Travelogue</title>
   </programme>
-  <programme start="20261206103000 -0700" stop="20261206110000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206103000" stop="20261206110000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261206110000 -0700" stop="20261206113000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206110000" stop="20261206113000" channel="CA| WOWTV">
     <title lang="en">Cantonese Opera</title>
   </programme>
-  <programme start="20261206113000 -0700" stop="20261206120000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206113000" stop="20261206120000" channel="CA| WOWTV">
     <title lang="en">Cantonese Opera</title>
   </programme>
-  <programme start="20261206120000 -0700" stop="20261206123000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206120000" stop="20261206123000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261206123000 -0700" stop="20261206130000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206123000" stop="20261206130000" channel="CA| WOWTV">
     <title lang="en">China News</title>
   </programme>
-  <programme start="20261206130000 -0700" stop="20261206133000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206130000" stop="20261206133000" channel="CA| WOWTV">
     <title lang="en">Urban Laugh Maker</title>
   </programme>
-  <programme start="20261206133000 -0700" stop="20261206140000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206133000" stop="20261206140000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261206140000 -0700" stop="20261206143000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206140000" stop="20261206143000" channel="CA| WOWTV">
     <title lang="en">Tasty China</title>
   </programme>
-  <programme start="20261206143000 -0700" stop="20261206150000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206143000" stop="20261206150000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261206150000 -0700" stop="20261206153000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206150000" stop="20261206153000" channel="CA| WOWTV">
     <title lang="en">Portrait of Current Real Life</title>
   </programme>
-  <programme start="20261206153000 -0700" stop="20261206160000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206153000" stop="20261206160000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261206160000 -0700" stop="20261206163000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206160000" stop="20261206163000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261206163000 -0700" stop="20261206170000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206163000" stop="20261206170000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261206170000 -0700" stop="20261206173000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206170000" stop="20261206173000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261206173000 -0700" stop="20261206180000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206173000" stop="20261206180000" channel="CA| WOWTV">
     <title lang="en">Special Edition</title>
   </programme>
-  <programme start="20261206180000 -0700" stop="20261206183000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206180000" stop="20261206183000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261206183000 -0700" stop="20261206190000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206183000" stop="20261206190000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261206190000 -0700" stop="20261206193000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206190000" stop="20261206193000" channel="CA| WOWTV">
     <title lang="en">Variety Show</title>
   </programme>
-  <programme start="20261206193000 -0700" stop="20261206200000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206193000" stop="20261206200000" channel="CA| WOWTV">
     <title lang="en">Variety Show</title>
   </programme>
-  <programme start="20261206200000 -0700" stop="20261206203000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206200000" stop="20261206203000" channel="CA| WOWTV">
     <title lang="en">Variety Show</title>
   </programme>
-  <programme start="20261206203000 -0700" stop="20261206210000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206203000" stop="20261206210000" channel="CA| WOWTV">
     <title lang="en">Variety Show</title>
   </programme>
-  <programme start="20261206210000 -0700" stop="20261206213000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206210000" stop="20261206213000" channel="CA| WOWTV">
     <title lang="en">Variety Show</title>
   </programme>
-  <programme start="20261206213000 -0700" stop="20261206220000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206213000" stop="20261206220000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261206220000 -0700" stop="20261206223000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206220000" stop="20261206223000" channel="CA| WOWTV">
     <title lang="en">A History Of China</title>
   </programme>
-  <programme start="20261206223000 -0700" stop="20261206230000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206223000" stop="20261206230000" channel="CA| WOWTV">
     <title lang="en">A History Of China</title>
   </programme>
-  <programme start="20261206230000 -0700" stop="20261206233000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206230000" stop="20261206233000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261206233000 -0700" stop="20261207000000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261206233000" stop="20261207000000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261207000000 -0700" stop="20261207003000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207000000" stop="20261207003000" channel="CA| WOWTV">
     <title lang="en">Cantonese Opera</title>
   </programme>
-  <programme start="20261207003000 -0700" stop="20261207010000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207003000" stop="20261207010000" channel="CA| WOWTV">
     <title lang="en">Cantonese Opera</title>
   </programme>
-  <programme start="20261207010000 -0700" stop="20261207013000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207010000" stop="20261207013000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261207013000 -0700" stop="20261207020000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207013000" stop="20261207020000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261207020000 -0700" stop="20261207023000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207020000" stop="20261207023000" channel="CA| WOWTV">
     <title lang="en">Rediscovering China</title>
   </programme>
-  <programme start="20261207023000 -0700" stop="20261207030000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207023000" stop="20261207030000" channel="CA| WOWTV">
     <title lang="en">China Insight</title>
   </programme>
-  <programme start="20261207030000 -0700" stop="20261207033000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207030000" stop="20261207033000" channel="CA| WOWTV">
     <title lang="en">Nature and Science</title>
   </programme>
-  <programme start="20261207033000 -0700" stop="20261207040000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207033000" stop="20261207040000" channel="CA| WOWTV">
     <title lang="en">Storyboard</title>
   </programme>
-  <programme start="20261207040000 -0700" stop="20261207043000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207040000" stop="20261207043000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261207043000 -0700" stop="20261207050000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207043000" stop="20261207050000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261207050000 -0700" stop="20261207053000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207050000" stop="20261207053000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261207053000 -0700" stop="20261207060000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207053000" stop="20261207060000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261207060000 -0700" stop="20261207061500 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207060000" stop="20261207061500" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261207061500 -0700" stop="20261207070000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207061500" stop="20261207070000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261207070000 -0700" stop="20261207073000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207070000" stop="20261207073000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261207073000 -0700" stop="20261207080000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207073000" stop="20261207080000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261207080000 -0700" stop="20261207083000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207080000" stop="20261207083000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261207083000 -0700" stop="20261207090000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207083000" stop="20261207090000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261207090000 -0700" stop="20261207093000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207090000" stop="20261207093000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261207093000 -0700" stop="20261207100000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207093000" stop="20261207100000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261207100000 -0700" stop="20261207103000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207100000" stop="20261207103000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261207103000 -0700" stop="20261207110000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207103000" stop="20261207110000" channel="CA| WOWTV">
     <title lang="en">Urban Laugh Maker</title>
   </programme>
-  <programme start="20261207110000 -0700" stop="20261207113000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207110000" stop="20261207113000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261207113000 -0700" stop="20261207120000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207113000" stop="20261207120000" channel="CA| WOWTV">
     <title lang="en">News From Both Sides of the Straits</title>
   </programme>
-  <programme start="20261207120000 -0700" stop="20261207123000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207120000" stop="20261207123000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261207123000 -0700" stop="20261207130000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207123000" stop="20261207130000" channel="CA| WOWTV">
     <title lang="en">China News</title>
   </programme>
-  <programme start="20261207130000 -0700" stop="20261207133000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207130000" stop="20261207133000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261207133000 -0700" stop="20261207140000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207133000" stop="20261207140000" channel="CA| WOWTV">
     <title lang="en">Biz Asia</title>
   </programme>
-  <programme start="20261207140000 -0700" stop="20261207143000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207140000" stop="20261207143000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261207143000 -0700" stop="20261207144500 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207143000" stop="20261207144500" channel="CA| WOWTV">
     <title lang="en">Asia Today</title>
   </programme>
-  <programme start="20261207144500 -0700" stop="20261207150000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207144500" stop="20261207150000" channel="CA| WOWTV">
     <title lang="en">Asia Today</title>
   </programme>
-  <programme start="20261207150000 -0700" stop="20261207153000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207150000" stop="20261207153000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261207153000 -0700" stop="20261207160000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207153000" stop="20261207160000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261207160000 -0700" stop="20261207163000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207160000" stop="20261207163000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261207163000 -0700" stop="20261207170000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207163000" stop="20261207170000" channel="CA| WOWTV">
     <title lang="en">Portrait of Current Real Life</title>
   </programme>
-  <programme start="20261207170000 -0700" stop="20261207173000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207170000" stop="20261207173000" channel="CA| WOWTV">
     <title lang="en">Life @ Five</title>
   </programme>
-  <programme start="20261207173000 -0700" stop="20261207180000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207173000" stop="20261207180000" channel="CA| WOWTV">
     <title lang="en">Urban Laugh Maker</title>
   </programme>
-  <programme start="20261207180000 -0700" stop="20261207183000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207180000" stop="20261207183000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261207183000 -0700" stop="20261207190000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207183000" stop="20261207190000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261207190000 -0700" stop="20261207193000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207190000" stop="20261207193000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261207193000 -0700" stop="20261207200000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207193000" stop="20261207200000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261207200000 -0700" stop="20261207203000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207200000" stop="20261207203000" channel="CA| WOWTV">
     <title lang="en">News From Both Sides of the Straits</title>
   </programme>
-  <programme start="20261207203000 -0700" stop="20261207210000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207203000" stop="20261207210000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261207210000 -0700" stop="20261207213000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207210000" stop="20261207213000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261207213000 -0700" stop="20261207220000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207213000" stop="20261207220000" channel="CA| WOWTV">
     <title lang="en">Tasty China</title>
   </programme>
-  <programme start="20261207220000 -0700" stop="20261207223000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207220000" stop="20261207223000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261207223000 -0700" stop="20261207230000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207223000" stop="20261207230000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261207230000 -0700" stop="20261207233000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207230000" stop="20261207233000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261207233000 -0700" stop="20261208000000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261207233000" stop="20261208000000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261208000000 -0700" stop="20261208003000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208000000" stop="20261208003000" channel="CA| WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
-  <programme start="20261208003000 -0700" stop="20261208010000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208003000" stop="20261208010000" channel="CA| WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
-  <programme start="20261208010000 -0700" stop="20261208013000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208010000" stop="20261208013000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261208013000 -0700" stop="20261208020000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208013000" stop="20261208020000" channel="CA| WOWTV">
     <title lang="en">The House of 73 Tenants IV</title>
   </programme>
-  <programme start="20261208020000 -0700" stop="20261208023000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208020000" stop="20261208023000" channel="CA| WOWTV">
     <title lang="en">Travelogue</title>
   </programme>
-  <programme start="20261208023000 -0700" stop="20261208030000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208023000" stop="20261208030000" channel="CA| WOWTV">
     <title lang="en">Special Edition</title>
   </programme>
-  <programme start="20261208030000 -0700" stop="20261208033000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208030000" stop="20261208033000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261208033000 -0700" stop="20261208040000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208033000" stop="20261208040000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261208040000 -0700" stop="20261208043000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208040000" stop="20261208043000" channel="CA| WOWTV">
     <title lang="en">Travelogue</title>
   </programme>
-  <programme start="20261208043000 -0700" stop="20261208050000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208043000" stop="20261208050000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261208050000 -0700" stop="20261208053000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208050000" stop="20261208053000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261208053000 -0700" stop="20261208060000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208053000" stop="20261208060000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261208060000 -0700" stop="20261208063000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208060000" stop="20261208063000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261208063000 -0700" stop="20261208070000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208063000" stop="20261208070000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261208070000 -0700" stop="20261208073000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208070000" stop="20261208073000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261208073000 -0700" stop="20261208080000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208073000" stop="20261208080000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261208080000 -0700" stop="20261208083000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208080000" stop="20261208083000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261208083000 -0700" stop="20261208090000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208083000" stop="20261208090000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261208090000 -0700" stop="20261208093000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208090000" stop="20261208093000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261208093000 -0700" stop="20261208100000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208093000" stop="20261208100000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261208100000 -0700" stop="20261208103000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208100000" stop="20261208103000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261208103000 -0700" stop="20261208110000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208103000" stop="20261208110000" channel="CA| WOWTV">
     <title lang="en">Urban Laugh Maker</title>
   </programme>
-  <programme start="20261208110000 -0700" stop="20261208113000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208110000" stop="20261208113000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261208113000 -0700" stop="20261208120000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208113000" stop="20261208120000" channel="CA| WOWTV">
     <title lang="en">News From Both Sides of the Straits</title>
   </programme>
-  <programme start="20261208120000 -0700" stop="20261208123000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208120000" stop="20261208123000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261208123000 -0700" stop="20261208130000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208123000" stop="20261208130000" channel="CA| WOWTV">
     <title lang="en">China News</title>
   </programme>
-  <programme start="20261208130000 -0700" stop="20261208133000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208130000" stop="20261208133000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261208133000 -0700" stop="20261208140000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208133000" stop="20261208140000" channel="CA| WOWTV">
     <title lang="en">Biz Asia</title>
   </programme>
-  <programme start="20261208140000 -0700" stop="20261208143000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208140000" stop="20261208143000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261208143000 -0700" stop="20261208144500 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208143000" stop="20261208144500" channel="CA| WOWTV">
     <title lang="en">Asia Today</title>
   </programme>
-  <programme start="20261208144500 -0700" stop="20261208150000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208144500" stop="20261208150000" channel="CA| WOWTV">
     <title lang="en">Asia Today</title>
   </programme>
-  <programme start="20261208150000 -0700" stop="20261208153000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208150000" stop="20261208153000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261208153000 -0700" stop="20261208160000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208153000" stop="20261208160000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261208160000 -0700" stop="20261208163000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208160000" stop="20261208163000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261208163000 -0700" stop="20261208170000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208163000" stop="20261208170000" channel="CA| WOWTV">
     <title lang="en">Tasty China</title>
   </programme>
-  <programme start="20261208170000 -0700" stop="20261208173000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208170000" stop="20261208173000" channel="CA| WOWTV">
     <title lang="en">Life @ Five</title>
   </programme>
-  <programme start="20261208173000 -0700" stop="20261208180000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208173000" stop="20261208180000" channel="CA| WOWTV">
     <title lang="en">Urban Laugh Maker</title>
   </programme>
-  <programme start="20261208180000 -0700" stop="20261208183000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208180000" stop="20261208183000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261208183000 -0700" stop="20261208190000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208183000" stop="20261208190000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261208190000 -0700" stop="20261208193000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208190000" stop="20261208193000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261208193000 -0700" stop="20261208200000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208193000" stop="20261208200000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261208200000 -0700" stop="20261208203000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208200000" stop="20261208203000" channel="CA| WOWTV">
     <title lang="en">News From Both Sides of the Straits</title>
   </programme>
-  <programme start="20261208203000 -0700" stop="20261208210000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208203000" stop="20261208210000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261208210000 -0700" stop="20261208213000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208210000" stop="20261208213000" channel="CA| WOWTV">
     <title lang="en">A History Of China</title>
   </programme>
-  <programme start="20261208213000 -0700" stop="20261208220000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208213000" stop="20261208220000" channel="CA| WOWTV">
     <title lang="en">A History Of China</title>
   </programme>
-  <programme start="20261208220000 -0700" stop="20261208223000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208220000" stop="20261208223000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261208223000 -0700" stop="20261208230000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208223000" stop="20261208230000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261208230000 -0700" stop="20261208233000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208230000" stop="20261208233000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261208233000 -0700" stop="20261209000000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261208233000" stop="20261209000000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261209000000 -0700" stop="20261209003000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209000000" stop="20261209003000" channel="CA| WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
-  <programme start="20261209003000 -0700" stop="20261209010000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209003000" stop="20261209010000" channel="CA| WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
-  <programme start="20261209010000 -0700" stop="20261209013000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209010000" stop="20261209013000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261209013000 -0700" stop="20261209020000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209013000" stop="20261209020000" channel="CA| WOWTV">
     <title lang="en">The House of 73 Tenants IV</title>
   </programme>
-  <programme start="20261209020000 -0700" stop="20261209023000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209020000" stop="20261209023000" channel="CA| WOWTV">
     <title lang="en">Travelogue</title>
   </programme>
-  <programme start="20261209023000 -0700" stop="20261209030000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209023000" stop="20261209030000" channel="CA| WOWTV">
     <title lang="en">Special Edition</title>
   </programme>
-  <programme start="20261209030000 -0700" stop="20261209033000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209030000" stop="20261209033000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261209033000 -0700" stop="20261209040000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209033000" stop="20261209040000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261209040000 -0700" stop="20261209043000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209040000" stop="20261209043000" channel="CA| WOWTV">
     <title lang="en">Travelogue</title>
   </programme>
-  <programme start="20261209043000 -0700" stop="20261209050000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209043000" stop="20261209050000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261209050000 -0700" stop="20261209053000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209050000" stop="20261209053000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261209053000 -0700" stop="20261209060000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209053000" stop="20261209060000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261209060000 -0700" stop="20261209063000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209060000" stop="20261209063000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261209063000 -0700" stop="20261209070000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209063000" stop="20261209070000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261209070000 -0700" stop="20261209073000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209070000" stop="20261209073000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261209073000 -0700" stop="20261209080000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209073000" stop="20261209080000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261209080000 -0700" stop="20261209083000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209080000" stop="20261209083000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261209083000 -0700" stop="20261209090000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209083000" stop="20261209090000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261209090000 -0700" stop="20261209093000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209090000" stop="20261209093000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261209093000 -0700" stop="20261209100000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209093000" stop="20261209100000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261209100000 -0700" stop="20261209103000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209100000" stop="20261209103000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261209103000 -0700" stop="20261209110000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209103000" stop="20261209110000" channel="CA| WOWTV">
     <title lang="en">Urban Laugh Maker</title>
   </programme>
-  <programme start="20261209110000 -0700" stop="20261209113000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209110000" stop="20261209113000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261209113000 -0700" stop="20261209120000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209113000" stop="20261209120000" channel="CA| WOWTV">
     <title lang="en">News From Both Sides of the Straits</title>
   </programme>
-  <programme start="20261209120000 -0700" stop="20261209123000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209120000" stop="20261209123000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261209123000 -0700" stop="20261209130000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209123000" stop="20261209130000" channel="CA| WOWTV">
     <title lang="en">China News</title>
   </programme>
-  <programme start="20261209130000 -0700" stop="20261209133000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209130000" stop="20261209133000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261209133000 -0700" stop="20261209140000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209133000" stop="20261209140000" channel="CA| WOWTV">
     <title lang="en">Biz Asia</title>
   </programme>
-  <programme start="20261209140000 -0700" stop="20261209143000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209140000" stop="20261209143000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261209143000 -0700" stop="20261209144500 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209143000" stop="20261209144500" channel="CA| WOWTV">
     <title lang="en">Asia Today</title>
   </programme>
-  <programme start="20261209144500 -0700" stop="20261209150000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209144500" stop="20261209150000" channel="CA| WOWTV">
     <title lang="en">Asia Today</title>
   </programme>
-  <programme start="20261209150000 -0700" stop="20261209153000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209150000" stop="20261209153000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261209153000 -0700" stop="20261209160000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209153000" stop="20261209160000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261209160000 -0700" stop="20261209163000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209160000" stop="20261209163000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261209163000 -0700" stop="20261209170000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209163000" stop="20261209170000" channel="CA| WOWTV">
     <title lang="en">Portrait of Current Real Life</title>
   </programme>
-  <programme start="20261209170000 -0700" stop="20261209173000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209170000" stop="20261209173000" channel="CA| WOWTV">
     <title lang="en">Life @ Five</title>
   </programme>
-  <programme start="20261209173000 -0700" stop="20261209180000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209173000" stop="20261209180000" channel="CA| WOWTV">
     <title lang="en">Urban Laugh Maker</title>
   </programme>
-  <programme start="20261209180000 -0700" stop="20261209183000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209180000" stop="20261209183000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261209183000 -0700" stop="20261209190000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209183000" stop="20261209190000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261209190000 -0700" stop="20261209193000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209190000" stop="20261209193000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261209193000 -0700" stop="20261209200000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209193000" stop="20261209200000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261209200000 -0700" stop="20261209203000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209200000" stop="20261209203000" channel="CA| WOWTV">
     <title lang="en">News From Both Sides of the Straits</title>
   </programme>
-  <programme start="20261209203000 -0700" stop="20261209210000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209203000" stop="20261209210000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261209210000 -0700" stop="20261209213000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209210000" stop="20261209213000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261209213000 -0700" stop="20261209220000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209213000" stop="20261209220000" channel="CA| WOWTV">
     <title lang="en">Tasty China</title>
   </programme>
-  <programme start="20261209220000 -0700" stop="20261209223000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209220000" stop="20261209223000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261209223000 -0700" stop="20261209230000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209223000" stop="20261209230000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261209230000 -0700" stop="20261209233000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209230000" stop="20261209233000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261209233000 -0700" stop="20261210000000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261209233000" stop="20261210000000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261210000000 -0700" stop="20261210003000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210000000" stop="20261210003000" channel="CA| WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
-  <programme start="20261210003000 -0700" stop="20261210010000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210003000" stop="20261210010000" channel="CA| WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
-  <programme start="20261210010000 -0700" stop="20261210013000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210010000" stop="20261210013000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261210013000 -0700" stop="20261210020000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210013000" stop="20261210020000" channel="CA| WOWTV">
     <title lang="en">The House of 73 Tenants IV</title>
   </programme>
-  <programme start="20261210020000 -0700" stop="20261210023000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210020000" stop="20261210023000" channel="CA| WOWTV">
     <title lang="en">Travelogue</title>
   </programme>
-  <programme start="20261210023000 -0700" stop="20261210030000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210023000" stop="20261210030000" channel="CA| WOWTV">
     <title lang="en">Special Edition</title>
   </programme>
-  <programme start="20261210030000 -0700" stop="20261210033000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210030000" stop="20261210033000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261210033000 -0700" stop="20261210040000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210033000" stop="20261210040000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261210040000 -0700" stop="20261210043000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210040000" stop="20261210043000" channel="CA| WOWTV">
     <title lang="en">Travelogue</title>
   </programme>
-  <programme start="20261210043000 -0700" stop="20261210050000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210043000" stop="20261210050000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261210050000 -0700" stop="20261210053000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210050000" stop="20261210053000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261210053000 -0700" stop="20261210060000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210053000" stop="20261210060000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261210060000 -0700" stop="20261210063000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210060000" stop="20261210063000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261210063000 -0700" stop="20261210070000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210063000" stop="20261210070000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261210070000 -0700" stop="20261210073000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210070000" stop="20261210073000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261210073000 -0700" stop="20261210080000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210073000" stop="20261210080000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261210080000 -0700" stop="20261210083000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210080000" stop="20261210083000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261210083000 -0700" stop="20261210090000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210083000" stop="20261210090000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261210090000 -0700" stop="20261210093000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210090000" stop="20261210093000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261210093000 -0700" stop="20261210100000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210093000" stop="20261210100000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261210100000 -0700" stop="20261210103000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210100000" stop="20261210103000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261210103000 -0700" stop="20261210110000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210103000" stop="20261210110000" channel="CA| WOWTV">
     <title lang="en">Urban Laugh Maker</title>
   </programme>
-  <programme start="20261210110000 -0700" stop="20261210113000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210110000" stop="20261210113000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261210113000 -0700" stop="20261210120000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210113000" stop="20261210120000" channel="CA| WOWTV">
     <title lang="en">News From Both Sides of the Straits</title>
   </programme>
-  <programme start="20261210120000 -0700" stop="20261210123000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210120000" stop="20261210123000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261210123000 -0700" stop="20261210130000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210123000" stop="20261210130000" channel="CA| WOWTV">
     <title lang="en">China News</title>
   </programme>
-  <programme start="20261210130000 -0700" stop="20261210133000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210130000" stop="20261210133000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261210133000 -0700" stop="20261210140000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210133000" stop="20261210140000" channel="CA| WOWTV">
     <title lang="en">Biz Asia</title>
   </programme>
-  <programme start="20261210140000 -0700" stop="20261210143000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210140000" stop="20261210143000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261210143000 -0700" stop="20261210144500 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210143000" stop="20261210144500" channel="CA| WOWTV">
     <title lang="en">Asia Today</title>
   </programme>
-  <programme start="20261210144500 -0700" stop="20261210150000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210144500" stop="20261210150000" channel="CA| WOWTV">
     <title lang="en">Asia Today</title>
   </programme>
-  <programme start="20261210150000 -0700" stop="20261210153000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210150000" stop="20261210153000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261210153000 -0700" stop="20261210160000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210153000" stop="20261210160000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261210160000 -0700" stop="20261210163000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210160000" stop="20261210163000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261210163000 -0700" stop="20261210170000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210163000" stop="20261210170000" channel="CA| WOWTV">
     <title lang="en">Tasty China</title>
   </programme>
-  <programme start="20261210170000 -0700" stop="20261210173000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210170000" stop="20261210173000" channel="CA| WOWTV">
     <title lang="en">Life @ Five</title>
   </programme>
-  <programme start="20261210173000 -0700" stop="20261210180000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210173000" stop="20261210180000" channel="CA| WOWTV">
     <title lang="en">Urban Laugh Maker</title>
   </programme>
-  <programme start="20261210180000 -0700" stop="20261210183000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210180000" stop="20261210183000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261210183000 -0700" stop="20261210190000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210183000" stop="20261210190000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261210190000 -0700" stop="20261210193000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210190000" stop="20261210193000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261210193000 -0700" stop="20261210200000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210193000" stop="20261210200000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261210200000 -0700" stop="20261210203000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210200000" stop="20261210203000" channel="CA| WOWTV">
     <title lang="en">News From Both Sides of the Straits</title>
   </programme>
-  <programme start="20261210203000 -0700" stop="20261210210000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210203000" stop="20261210210000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261210210000 -0700" stop="20261210213000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210210000" stop="20261210213000" channel="CA| WOWTV">
     <title lang="en">A History Of China</title>
   </programme>
-  <programme start="20261210213000 -0700" stop="20261210220000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210213000" stop="20261210220000" channel="CA| WOWTV">
     <title lang="en">A History Of China</title>
   </programme>
-  <programme start="20261210220000 -0700" stop="20261210223000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210220000" stop="20261210223000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261210223000 -0700" stop="20261210230000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210223000" stop="20261210230000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261210230000 -0700" stop="20261210233000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210230000" stop="20261210233000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261210233000 -0700" stop="20261211000000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261210233000" stop="20261211000000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261211000000 -0700" stop="20261211003000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211000000" stop="20261211003000" channel="CA| WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
-  <programme start="20261211003000 -0700" stop="20261211010000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211003000" stop="20261211010000" channel="CA| WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
-  <programme start="20261211010000 -0700" stop="20261211013000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211010000" stop="20261211013000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261211013000 -0700" stop="20261211020000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211013000" stop="20261211020000" channel="CA| WOWTV">
     <title lang="en">The House of 73 Tenants IV</title>
   </programme>
-  <programme start="20261211020000 -0700" stop="20261211023000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211020000" stop="20261211023000" channel="CA| WOWTV">
     <title lang="en">Travelogue</title>
   </programme>
-  <programme start="20261211023000 -0700" stop="20261211030000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211023000" stop="20261211030000" channel="CA| WOWTV">
     <title lang="en">Special Edition</title>
   </programme>
-  <programme start="20261211030000 -0700" stop="20261211033000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211030000" stop="20261211033000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261211033000 -0700" stop="20261211040000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211033000" stop="20261211040000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261211040000 -0700" stop="20261211043000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211040000" stop="20261211043000" channel="CA| WOWTV">
     <title lang="en">Travelogue</title>
   </programme>
-  <programme start="20261211043000 -0700" stop="20261211050000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211043000" stop="20261211050000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261211050000 -0700" stop="20261211053000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211050000" stop="20261211053000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261211053000 -0700" stop="20261211060000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211053000" stop="20261211060000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261211060000 -0700" stop="20261211063000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211060000" stop="20261211063000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261211063000 -0700" stop="20261211070000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211063000" stop="20261211070000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261211070000 -0700" stop="20261211073000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211070000" stop="20261211073000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261211073000 -0700" stop="20261211080000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211073000" stop="20261211080000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261211080000 -0700" stop="20261211083000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211080000" stop="20261211083000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261211083000 -0700" stop="20261211090000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211083000" stop="20261211090000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261211090000 -0700" stop="20261211093000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211090000" stop="20261211093000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261211093000 -0700" stop="20261211100000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211093000" stop="20261211100000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261211100000 -0700" stop="20261211103000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211100000" stop="20261211103000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261211103000 -0700" stop="20261211110000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211103000" stop="20261211110000" channel="CA| WOWTV">
     <title lang="en">Urban Laugh Maker</title>
   </programme>
-  <programme start="20261211110000 -0700" stop="20261211113000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211110000" stop="20261211113000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261211113000 -0700" stop="20261211120000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211113000" stop="20261211120000" channel="CA| WOWTV">
     <title lang="en">News From Both Sides of the Straits</title>
   </programme>
-  <programme start="20261211120000 -0700" stop="20261211123000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211120000" stop="20261211123000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261211123000 -0700" stop="20261211130000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211123000" stop="20261211130000" channel="CA| WOWTV">
     <title lang="en">China News</title>
   </programme>
-  <programme start="20261211130000 -0700" stop="20261211133000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211130000" stop="20261211133000" channel="CA| WOWTV">
     <title lang="en">News Today</title>
   </programme>
-  <programme start="20261211133000 -0700" stop="20261211140000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211133000" stop="20261211140000" channel="CA| WOWTV">
     <title lang="en">Biz Asia</title>
   </programme>
-  <programme start="20261211140000 -0700" stop="20261211143000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211140000" stop="20261211143000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261211143000 -0700" stop="20261211144500 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211143000" stop="20261211144500" channel="CA| WOWTV">
     <title lang="en">Asia Today</title>
   </programme>
-  <programme start="20261211144500 -0700" stop="20261211150000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211144500" stop="20261211150000" channel="CA| WOWTV">
     <title lang="en">Asia Today</title>
   </programme>
-  <programme start="20261211150000 -0700" stop="20261211153000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211150000" stop="20261211153000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261211153000 -0700" stop="20261211160000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211153000" stop="20261211160000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261211160000 -0700" stop="20261211163000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211160000" stop="20261211163000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261211163000 -0700" stop="20261211170000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211163000" stop="20261211170000" channel="CA| WOWTV">
     <title lang="en">Tasty China</title>
   </programme>
-  <programme start="20261211170000 -0700" stop="20261211173000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211170000" stop="20261211173000" channel="CA| WOWTV">
     <title lang="en">Life @ Five</title>
   </programme>
-  <programme start="20261211173000 -0700" stop="20261211180000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211173000" stop="20261211180000" channel="CA| WOWTV">
     <title lang="en">Urban Laugh Maker</title>
   </programme>
-  <programme start="20261211180000 -0700" stop="20261211183000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211180000" stop="20261211183000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261211183000 -0700" stop="20261211190000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211183000" stop="20261211190000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261211190000 -0700" stop="20261211193000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211190000" stop="20261211193000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261211193000 -0700" stop="20261211200000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211193000" stop="20261211200000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261211200000 -0700" stop="20261211203000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211200000" stop="20261211203000" channel="CA| WOWTV">
     <title lang="en">News From Both Sides of the Straits</title>
   </programme>
-  <programme start="20261211203000 -0700" stop="20261211210000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211203000" stop="20261211210000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261211210000 -0700" stop="20261211213000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211210000" stop="20261211213000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261211213000 -0700" stop="20261211220000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211213000" stop="20261211220000" channel="CA| WOWTV">
     <title lang="en">Tasty China</title>
   </programme>
-  <programme start="20261211220000 -0700" stop="20261211223000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211220000" stop="20261211223000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261211223000 -0700" stop="20261211230000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211223000" stop="20261211230000" channel="CA| WOWTV">
     <title lang="en">Mandarin Drama</title>
   </programme>
-  <programme start="20261211230000 -0700" stop="20261211233000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211230000" stop="20261211233000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261211233000 -0700" stop="20261212000000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261211233000" stop="20261212000000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261212000000 -0700" stop="20261212003000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212000000" stop="20261212003000" channel="CA| WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
-  <programme start="20261212003000 -0700" stop="20261212010000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212003000" stop="20261212010000" channel="CA| WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
-  <programme start="20261212010000 -0700" stop="20261212013000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212010000" stop="20261212013000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261212013000 -0700" stop="20261212020000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212013000" stop="20261212020000" channel="CA| WOWTV">
     <title lang="en">The House of 73 Tenants IV</title>
   </programme>
-  <programme start="20261212020000 -0700" stop="20261212023000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212020000" stop="20261212023000" channel="CA| WOWTV">
     <title lang="en">Travelogue</title>
   </programme>
-  <programme start="20261212023000 -0700" stop="20261212030000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212023000" stop="20261212030000" channel="CA| WOWTV">
     <title lang="en">Special Edition</title>
   </programme>
-  <programme start="20261212030000 -0700" stop="20261212033000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212030000" stop="20261212033000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261212033000 -0700" stop="20261212040000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212033000" stop="20261212040000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261212040000 -0700" stop="20261212043000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212040000" stop="20261212043000" channel="CA| WOWTV">
     <title lang="en">Travelogue</title>
   </programme>
-  <programme start="20261212043000 -0700" stop="20261212050000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212043000" stop="20261212050000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261212050000 -0700" stop="20261212053000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212050000" stop="20261212053000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261212053000 -0700" stop="20261212060000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212053000" stop="20261212060000" channel="CA| WOWTV">
     <title lang="en">Vietnamese Drama</title>
   </programme>
-  <programme start="20261212060000 -0700" stop="20261212063000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212060000" stop="20261212063000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261212063000 -0700" stop="20261212070000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212063000" stop="20261212070000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261212070000 -0700" stop="20261212073000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212070000" stop="20261212073000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261212073000 -0700" stop="20261212080000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212073000" stop="20261212080000" channel="CA| WOWTV">
     <title lang="en">Sobem</title>
   </programme>
-  <programme start="20261212080000 -0700" stop="20261212083000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212080000" stop="20261212083000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261212083000 -0700" stop="20261212090000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212083000" stop="20261212090000" channel="CA| WOWTV">
     <title lang="en">Tasty China</title>
   </programme>
-  <programme start="20261212090000 -0700" stop="20261212093000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212090000" stop="20261212093000" channel="CA| WOWTV">
     <title lang="en">Special Edition</title>
   </programme>
-  <programme start="20261212093000 -0700" stop="20261212100000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212093000" stop="20261212100000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261212100000 -0700" stop="20261212103000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212100000" stop="20261212103000" channel="CA| WOWTV">
     <title lang="en">Portrait of Current Real Life</title>
   </programme>
-  <programme start="20261212103000 -0700" stop="20261212110000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212103000" stop="20261212110000" channel="CA| WOWTV">
     <title lang="en">Tasty China</title>
   </programme>
-  <programme start="20261212110000 -0700" stop="20261212113000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212110000" stop="20261212113000" channel="CA| WOWTV">
     <title lang="en">Toronto Weekly</title>
   </programme>
-  <programme start="20261212113000 -0700" stop="20261212120000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212113000" stop="20261212120000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261212120000 -0700" stop="20261212123000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212120000" stop="20261212123000" channel="CA| WOWTV">
     <title lang="en">City News</title>
   </programme>
-  <programme start="20261212123000 -0700" stop="20261212130000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212123000" stop="20261212130000" channel="CA| WOWTV">
     <title lang="en">China News</title>
   </programme>
-  <programme start="20261212130000 -0700" stop="20261212133000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212130000" stop="20261212133000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261212133000 -0700" stop="20261212140000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212133000" stop="20261212140000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261212140000 -0700" stop="20261212143000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212140000" stop="20261212143000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261212143000 -0700" stop="20261212150000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212143000" stop="20261212150000" channel="CA| WOWTV">
     <title lang="en">Tasty China</title>
   </programme>
-  <programme start="20261212150000 -0700" stop="20261212153000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212150000" stop="20261212153000" channel="CA| WOWTV">
     <title lang="en">I Love Good Food</title>
   </programme>
-  <programme start="20261212153000 -0700" stop="20261212160000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212153000" stop="20261212160000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261212160000 -0700" stop="20261212163000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212160000" stop="20261212163000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261212163000 -0700" stop="20261212170000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212163000" stop="20261212170000" channel="CA| WOWTV">
     <title lang="en">The House of 72 Tenants</title>
   </programme>
-  <programme start="20261212170000 -0700" stop="20261212173000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212170000" stop="20261212173000" channel="CA| WOWTV">
     <title lang="en">Variety Show</title>
   </programme>
-  <programme start="20261212173000 -0700" stop="20261212180000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212173000" stop="20261212180000" channel="CA| WOWTV">
     <title lang="en">Talk With Famous Doctors</title>
   </programme>
-  <programme start="20261212180000 -0700" stop="20261212183000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212180000" stop="20261212183000" channel="CA| WOWTV">
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
-  <programme start="20261212183000 -0700" stop="20261212190000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212183000" stop="20261212190000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
-  <programme start="20261212190000 -0700" stop="20261212193000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212190000" stop="20261212193000" channel="CA| WOWTV">
     <title lang="en">Variety Show</title>
   </programme>
-  <programme start="20261212193000 -0700" stop="20261212200000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212193000" stop="20261212200000" channel="CA| WOWTV">
     <title lang="en">Poetry Calligraphy Painting</title>
   </programme>
-  <programme start="20261212200000 -0700" stop="20261212203000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212200000" stop="20261212203000" channel="CA| WOWTV">
     <title lang="en">A History Of China</title>
   </programme>
-  <programme start="20261212203000 -0700" stop="20261212210000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212203000" stop="20261212210000" channel="CA| WOWTV">
     <title lang="en">A History Of China</title>
   </programme>
-  <programme start="20261212210000 -0700" stop="20261212220000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212210000" stop="20261212220000" channel="CA| WOWTV">
     <title lang="en">Dream House</title>
   </programme>
-  <programme start="20261212220000 -0700" stop="20261212223000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212220000" stop="20261212223000" channel="CA| WOWTV">
     <title lang="en">Dream House</title>
   </programme>
-  <programme start="20261212223000 -0700" stop="20261212230000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212223000" stop="20261212230000" channel="CA| WOWTV">
     <title lang="en">History Legend</title>
   </programme>
-  <programme start="20261212230000 -0700" stop="20261212233000 -0700" channel="wowtv-canada.ca">
+  <programme start="20261212230000" stop="20261212233000" channel="CA| WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
 </tv>
