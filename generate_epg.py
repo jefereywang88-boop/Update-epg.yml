@@ -152,7 +152,7 @@ def build_xmltv(
         "tv",
         {
             "generator-info-name": "MultiChannel-GitHub-EPG",
-            "source-info-url": "https://www.ontvtonight.com/ca/",
+            "source-info-url": "https://www.ontvtonight.com/ca/guide/listings/channel/305618362/wowtv-hdtv-canada.html",
         },
     )
 
