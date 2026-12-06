@@ -11,8 +11,8 @@ import requests
 # Configure channels here (each channel can use its own local timezone)
 CHANNELS = [
     {
-        "id": "wowtv-canada.ca",
-        "name": "WOWTV HDTV (Canada)",
+        "id": "CA| WOWTV",
+        "name": "CA| WOWTV",
         "url": "https://www.ontvtonight.com/ca/guide/listings/channel/305618362/wowtv-hdtv-canada.html",
         "tz": "America/Vancouver",
     },
@@ -50,7 +50,7 @@ def parse_start_time(base_date: date, time_text: str, tz: ZoneInfo) -> datetime:
 
 
 def format_xmltv_dt(dt: datetime) -> str:
-    return dt.strftime("%Y%m%d%H%M%S %z")
+    return dt.strftime("%Y%m%d%H%M%S")
 
 
 def fetch_soup(session: requests.Session, url: str) -> BeautifulSoup:
