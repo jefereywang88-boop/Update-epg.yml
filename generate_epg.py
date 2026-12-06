@@ -11,7 +11,7 @@ import requests
 # Configure channels here (each channel can use its own local timezone)
 CHANNELS = [
     {
-        "id": "CA| WOWTV",
+        "id": "WOWTV",
         "name": "CA| WOWTV",
         "url": "https://www.ontvtonight.com/ca/guide/listings/channel/305618362/wowtv-hdtv-canada.html",
         "tz": "America/Vancouver",
