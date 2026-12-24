@@ -3,153 +3,6 @@
   <channel id="WOWTV">
     <display-name>CA| WOWTV</display-name>
   </channel>
-  <programme start="20261223000000" stop="20261223003000" channel="WOWTV">
-    <title lang="en">Cantonese Drama</title>
-  </programme>
-  <programme start="20261223003000" stop="20261223010000" channel="WOWTV">
-    <title lang="en">Cantonese Drama</title>
-  </programme>
-  <programme start="20261223010000" stop="20261223013000" channel="WOWTV">
-    <title lang="en">The House of 72 Tenants</title>
-  </programme>
-  <programme start="20261223013000" stop="20261223020000" channel="WOWTV">
-    <title lang="en">The House of 73 Tenants IV</title>
-  </programme>
-  <programme start="20261223020000" stop="20261223023000" channel="WOWTV">
-    <title lang="en">Travelogue</title>
-  </programme>
-  <programme start="20261223023000" stop="20261223030000" channel="WOWTV">
-    <title lang="en">Special Edition</title>
-  </programme>
-  <programme start="20261223030000" stop="20261223033000" channel="WOWTV">
-    <title lang="en">History Legend</title>
-  </programme>
-  <programme start="20261223033000" stop="20261223040000" channel="WOWTV">
-    <title lang="en">Poetry Calligraphy Painting</title>
-  </programme>
-  <programme start="20261223040000" stop="20261223043000" channel="WOWTV">
-    <title lang="en">Travelogue</title>
-  </programme>
-  <programme start="20261223043000" stop="20261223050000" channel="WOWTV">
-    <title lang="en">History Legend</title>
-  </programme>
-  <programme start="20261223050000" stop="20261223053000" channel="WOWTV">
-    <title lang="en">Vietnamese Drama</title>
-  </programme>
-  <programme start="20261223053000" stop="20261223060000" channel="WOWTV">
-    <title lang="en">Vietnamese Drama</title>
-  </programme>
-  <programme start="20261223060000" stop="20261223063000" channel="WOWTV">
-    <title lang="en">WOWtv Cantonese News</title>
-  </programme>
-  <programme start="20261223063000" stop="20261223070000" channel="WOWTV">
-    <title lang="en">WOWtv Cantonese News</title>
-  </programme>
-  <programme start="20261223070000" stop="20261223073000" channel="WOWTV">
-    <title lang="en">News Today</title>
-  </programme>
-  <programme start="20261223073000" stop="20261223080000" channel="WOWTV">
-    <title lang="en">News Today</title>
-  </programme>
-  <programme start="20261223080000" stop="20261223083000" channel="WOWTV">
-    <title lang="en">WOWtv Cantonese News</title>
-  </programme>
-  <programme start="20261223083000" stop="20261223090000" channel="WOWTV">
-    <title lang="en">City News</title>
-  </programme>
-  <programme start="20261223090000" stop="20261223093000" channel="WOWTV">
-    <title lang="en">City News</title>
-  </programme>
-  <programme start="20261223093000" stop="20261223100000" channel="WOWTV">
-    <title lang="en">The House of 72 Tenants</title>
-  </programme>
-  <programme start="20261223100000" stop="20261223103000" channel="WOWTV">
-    <title lang="en">Talk With Famous Doctors</title>
-  </programme>
-  <programme start="20261223103000" stop="20261223110000" channel="WOWTV">
-    <title lang="en">Urban Laugh Maker</title>
-  </programme>
-  <programme start="20261223110000" stop="20261223113000" channel="WOWTV">
-    <title lang="en">I Love Good Food</title>
-  </programme>
-  <programme start="20261223113000" stop="20261223120000" channel="WOWTV">
-    <title lang="en">News From Both Sides of the Straits</title>
-  </programme>
-  <programme start="20261223120000" stop="20261223123000" channel="WOWTV">
-    <title lang="en">City News</title>
-  </programme>
-  <programme start="20261223123000" stop="20261223130000" channel="WOWTV">
-    <title lang="en">China News</title>
-  </programme>
-  <programme start="20261223130000" stop="20261223133000" channel="WOWTV">
-    <title lang="en">News Today</title>
-  </programme>
-  <programme start="20261223133000" stop="20261223140000" channel="WOWTV">
-    <title lang="en">Biz Asia</title>
-  </programme>
-  <programme start="20261223140000" stop="20261223143000" channel="WOWTV">
-    <title lang="en">Talk With Famous Doctors</title>
-  </programme>
-  <programme start="20261223143000" stop="20261223144500" channel="WOWTV">
-    <title lang="en">Asia Today</title>
-  </programme>
-  <programme start="20261223144500" stop="20261223150000" channel="WOWTV">
-    <title lang="en">Asia Today</title>
-  </programme>
-  <programme start="20261223150000" stop="20261223153000" channel="WOWTV">
-    <title lang="en">Mandarin Drama</title>
-  </programme>
-  <programme start="20261223153000" stop="20261223160000" channel="WOWTV">
-    <title lang="en">Mandarin Drama</title>
-  </programme>
-  <programme start="20261223160000" stop="20261223163000" channel="WOWTV">
-    <title lang="en">Poetry Calligraphy Painting</title>
-  </programme>
-  <programme start="20261223163000" stop="20261223170000" channel="WOWTV">
-    <title lang="en">Portrait of Current Real Life</title>
-  </programme>
-  <programme start="20261223170000" stop="20261223173000" channel="WOWTV">
-    <title lang="en">Life @ Five</title>
-  </programme>
-  <programme start="20261223173000" stop="20261223180000" channel="WOWTV">
-    <title lang="en">Urban Laugh Maker</title>
-  </programme>
-  <programme start="20261223180000" stop="20261223183000" channel="WOWTV">
-    <title lang="en">WOWtv Mandarin News</title>
-  </programme>
-  <programme start="20261223183000" stop="20261223190000" channel="WOWTV">
-    <title lang="en">WOWtv Cantonese News</title>
-  </programme>
-  <programme start="20261223190000" stop="20261223193000" channel="WOWTV">
-    <title lang="en">City News</title>
-  </programme>
-  <programme start="20261223193000" stop="20261223200000" channel="WOWTV">
-    <title lang="en">City News</title>
-  </programme>
-  <programme start="20261223200000" stop="20261223203000" channel="WOWTV">
-    <title lang="en">News From Both Sides of the Straits</title>
-  </programme>
-  <programme start="20261223203000" stop="20261223210000" channel="WOWTV">
-    <title lang="en">I Love Good Food</title>
-  </programme>
-  <programme start="20261223210000" stop="20261223213000" channel="WOWTV">
-    <title lang="en">Poetry Calligraphy Painting</title>
-  </programme>
-  <programme start="20261223213000" stop="20261223220000" channel="WOWTV">
-    <title lang="en">Tasty China</title>
-  </programme>
-  <programme start="20261223220000" stop="20261223223000" channel="WOWTV">
-    <title lang="en">Mandarin Drama</title>
-  </programme>
-  <programme start="20261223223000" stop="20261223230000" channel="WOWTV">
-    <title lang="en">Mandarin Drama</title>
-  </programme>
-  <programme start="20261223230000" stop="20261223233000" channel="WOWTV">
-    <title lang="en">WOWtv Mandarin News</title>
-  </programme>
-  <programme start="20261223233000" stop="20261224000000" channel="WOWTV">
-    <title lang="en">WOWtv Cantonese News</title>
-  </programme>
   <programme start="20261224000000" stop="20261224003000" channel="WOWTV">
     <title lang="en">Cantonese Drama</title>
   </programme>
@@ -1021,6 +874,153 @@
     <title lang="en">WOWtv Mandarin News</title>
   </programme>
   <programme start="20261229233000" stop="20261230000000" channel="WOWTV">
+    <title lang="en">WOWtv Cantonese News</title>
+  </programme>
+  <programme start="20261230000000" stop="20261230003000" channel="WOWTV">
+    <title lang="en">Cantonese Drama</title>
+  </programme>
+  <programme start="20261230003000" stop="20261230010000" channel="WOWTV">
+    <title lang="en">Cantonese Drama</title>
+  </programme>
+  <programme start="20261230010000" stop="20261230013000" channel="WOWTV">
+    <title lang="en">The House of 72 Tenants</title>
+  </programme>
+  <programme start="20261230013000" stop="20261230020000" channel="WOWTV">
+    <title lang="en">The House of 73 Tenants IV</title>
+  </programme>
+  <programme start="20261230020000" stop="20261230023000" channel="WOWTV">
+    <title lang="en">Travelogue</title>
+  </programme>
+  <programme start="20261230023000" stop="20261230030000" channel="WOWTV">
+    <title lang="en">Special Edition</title>
+  </programme>
+  <programme start="20261230030000" stop="20261230033000" channel="WOWTV">
+    <title lang="en">History Legend</title>
+  </programme>
+  <programme start="20261230033000" stop="20261230040000" channel="WOWTV">
+    <title lang="en">Poetry Calligraphy Painting</title>
+  </programme>
+  <programme start="20261230040000" stop="20261230043000" channel="WOWTV">
+    <title lang="en">Travelogue</title>
+  </programme>
+  <programme start="20261230043000" stop="20261230050000" channel="WOWTV">
+    <title lang="en">History Legend</title>
+  </programme>
+  <programme start="20261230050000" stop="20261230053000" channel="WOWTV">
+    <title lang="en">Vietnamese Drama</title>
+  </programme>
+  <programme start="20261230053000" stop="20261230060000" channel="WOWTV">
+    <title lang="en">Vietnamese Drama</title>
+  </programme>
+  <programme start="20261230060000" stop="20261230063000" channel="WOWTV">
+    <title lang="en">WOWtv Cantonese News</title>
+  </programme>
+  <programme start="20261230063000" stop="20261230070000" channel="WOWTV">
+    <title lang="en">WOWtv Cantonese News</title>
+  </programme>
+  <programme start="20261230070000" stop="20261230073000" channel="WOWTV">
+    <title lang="en">News Today</title>
+  </programme>
+  <programme start="20261230073000" stop="20261230080000" channel="WOWTV">
+    <title lang="en">News Today</title>
+  </programme>
+  <programme start="20261230080000" stop="20261230083000" channel="WOWTV">
+    <title lang="en">WOWtv Cantonese News</title>
+  </programme>
+  <programme start="20261230083000" stop="20261230090000" channel="WOWTV">
+    <title lang="en">City News</title>
+  </programme>
+  <programme start="20261230090000" stop="20261230093000" channel="WOWTV">
+    <title lang="en">City News</title>
+  </programme>
+  <programme start="20261230093000" stop="20261230100000" channel="WOWTV">
+    <title lang="en">The House of 72 Tenants</title>
+  </programme>
+  <programme start="20261230100000" stop="20261230103000" channel="WOWTV">
+    <title lang="en">Talk With Famous Doctors</title>
+  </programme>
+  <programme start="20261230103000" stop="20261230110000" channel="WOWTV">
+    <title lang="en">Urban Laugh Maker</title>
+  </programme>
+  <programme start="20261230110000" stop="20261230113000" channel="WOWTV">
+    <title lang="en">I Love Good Food</title>
+  </programme>
+  <programme start="20261230113000" stop="20261230120000" channel="WOWTV">
+    <title lang="en">News From Both Sides of the Straits</title>
+  </programme>
+  <programme start="20261230120000" stop="20261230123000" channel="WOWTV">
+    <title lang="en">City News</title>
+  </programme>
+  <programme start="20261230123000" stop="20261230130000" channel="WOWTV">
+    <title lang="en">China News</title>
+  </programme>
+  <programme start="20261230130000" stop="20261230133000" channel="WOWTV">
+    <title lang="en">News Today</title>
+  </programme>
+  <programme start="20261230133000" stop="20261230140000" channel="WOWTV">
+    <title lang="en">Biz Asia</title>
+  </programme>
+  <programme start="20261230140000" stop="20261230143000" channel="WOWTV">
+    <title lang="en">Talk With Famous Doctors</title>
+  </programme>
+  <programme start="20261230143000" stop="20261230144500" channel="WOWTV">
+    <title lang="en">Asia Today</title>
+  </programme>
+  <programme start="20261230144500" stop="20261230150000" channel="WOWTV">
+    <title lang="en">Asia Today</title>
+  </programme>
+  <programme start="20261230150000" stop="20261230153000" channel="WOWTV">
+    <title lang="en">Mandarin Drama</title>
+  </programme>
+  <programme start="20261230153000" stop="20261230160000" channel="WOWTV">
+    <title lang="en">Mandarin Drama</title>
+  </programme>
+  <programme start="20261230160000" stop="20261230163000" channel="WOWTV">
+    <title lang="en">Poetry Calligraphy Painting</title>
+  </programme>
+  <programme start="20261230163000" stop="20261230170000" channel="WOWTV">
+    <title lang="en">Portrait of Current Real Life</title>
+  </programme>
+  <programme start="20261230170000" stop="20261230173000" channel="WOWTV">
+    <title lang="en">Life @ Five</title>
+  </programme>
+  <programme start="20261230173000" stop="20261230180000" channel="WOWTV">
+    <title lang="en">Urban Laugh Maker</title>
+  </programme>
+  <programme start="20261230180000" stop="20261230183000" channel="WOWTV">
+    <title lang="en">WOWtv Mandarin News</title>
+  </programme>
+  <programme start="20261230183000" stop="20261230190000" channel="WOWTV">
+    <title lang="en">WOWtv Cantonese News</title>
+  </programme>
+  <programme start="20261230190000" stop="20261230193000" channel="WOWTV">
+    <title lang="en">City News</title>
+  </programme>
+  <programme start="20261230193000" stop="20261230200000" channel="WOWTV">
+    <title lang="en">City News</title>
+  </programme>
+  <programme start="20261230200000" stop="20261230203000" channel="WOWTV">
+    <title lang="en">News From Both Sides of the Straits</title>
+  </programme>
+  <programme start="20261230203000" stop="20261230210000" channel="WOWTV">
+    <title lang="en">I Love Good Food</title>
+  </programme>
+  <programme start="20261230210000" stop="20261230213000" channel="WOWTV">
+    <title lang="en">Poetry Calligraphy Painting</title>
+  </programme>
+  <programme start="20261230213000" stop="20261230220000" channel="WOWTV">
+    <title lang="en">Tasty China</title>
+  </programme>
+  <programme start="20261230220000" stop="20261230223000" channel="WOWTV">
+    <title lang="en">Mandarin Drama</title>
+  </programme>
+  <programme start="20261230223000" stop="20261230230000" channel="WOWTV">
+    <title lang="en">Mandarin Drama</title>
+  </programme>
+  <programme start="20261230230000" stop="20261230233000" channel="WOWTV">
+    <title lang="en">WOWtv Mandarin News</title>
+  </programme>
+  <programme start="20261230233000" stop="20261231000000" channel="WOWTV">
     <title lang="en">WOWtv Cantonese News</title>
   </programme>
 </tv>
